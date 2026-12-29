@@ -241,6 +241,11 @@ who is already a member of those channels:
 1. `#SRC-private` for private SRC-only discussion
 2. `#security-release-team` for private discussions with the security-release-team
 
+SRC coordination with etcd's independent vulnerability workflows happens in the
+private `#sig-etcd-src` channel. To ensure continuity, we should always have a
+few SRC members in that channel. To be added, ask an existing member of the
+channel. The SIG etcd chairs are the channel managers.
+
 Members who are stepping down must leave the channels themselves. 
 
 Finally, ask a `#slack-admins` member to add the new SRC member to the list of people who can post in `#announcements`. 
@@ -299,6 +304,7 @@ The following checklist can be pasted into an onboarding issue to track all the 
   - [ ] Verify 2-factor auth
   - [ ] `#SRC-private` membership
   - [ ] `#security-release-team` membership
+  - [ ] `#sig-etcd-src` membership (if needed, so a few SRC members are always in it)
 - [ ] Calendar meetings
 - [ ] Google Docs access
 ```
